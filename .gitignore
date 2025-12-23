@@ -1,0 +1,30 @@
+# Node / TypeScript
+node_modules
+dist
+build
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env / secrets
+.env
+backend/.env
+frontend/.env
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode
+.idea
+
+# Vite / frontend
+frontend/dist
+
+# Misc
+*.tgz
+*.tmp
+
+
